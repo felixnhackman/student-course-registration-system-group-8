@@ -132,62 +132,62 @@ if (!isset($_SESSION['loggedin'])) {
                     <div class="checkbox-grid">
                         <div class="checkbox-item">
                             <input type="checkbox" name="courses[]" id="cs101" value="CS101 - Introduction to Programming">
-                            <label for="cs101">CS101 - Introduction to Programming</label>
+                            <label for="cs101">CS101 - Advance Java Programming</label>
                         </div>
                         
                         <div class="checkbox-item">
                             <input type="checkbox" name="courses[]" id="cs102" value="CS102 - Data Structures">
-                            <label for="cs102">CS102 - Data Structures</label>
+                            <label for="cs102">CS102 - Backend Web Development</label>
                         </div>
                         
                         <div class="checkbox-item">
                             <input type="checkbox" name="courses[]" id="cs201" value="CS201 - Database Systems">
-                            <label for="cs201">CS201 - Database Systems</label>
+                            <label for="cs201">CS201 - Database Concepts and Systems</label>
                         </div>
                         
                         <div class="checkbox-item">
                             <input type="checkbox" name="courses[]" id="cs202" value="CS202 - Web Development">
-                            <label for="cs202">CS202 - Web Development</label>
+                            <label for="cs202">CS202 -Frontend Web Development</label>
                         </div>
                         
                         <div class="checkbox-item">
                             <input type="checkbox" name="courses[]" id="cs301" value="CS301 - Algorithms">
-                            <label for="cs301">CS301 - Algorithms</label>
+                            <label for="cs301">CS301 - Discrete Mathematics</label>
                         </div>
                         
                         <div class="checkbox-item">
                             <input type="checkbox" name="courses[]" id="cs302" value="CS302 - Operating Systems">
-                            <label for="cs302">CS302 - Operating Systems</label>
+                            <label for="cs302">CS302 - Operation Research</label>
                         </div>
                         
                         <div class="checkbox-item">
                             <input type="checkbox" name="courses[]" id="math101" value="MATH101 - Calculus I">
-                            <label for="math101">MATH101 - Calculus I</label>
+                            <label for="math101">SYS101 - System Analysis and Design</label>
                         </div>
                         
                         <div class="checkbox-item">
                             <input type="checkbox" name="courses[]" id="math201" value="MATH201 - Calculus II">
-                            <label for="math201">MATH201 - Calculus II</label>
+                            <label for="math201">OPS201 - Open Source</label>
                         </div>
                         
                         <div class="checkbox-item">
                             <input type="checkbox" name="courses[]" id="math301" value="MATH301 - Linear Algebra">
-                            <label for="math301">MATH301 - Linear Algebra</label>
+                            <label for="math301">COS301 - Communication Skills</label>
                         </div>
                         
                         <div class="checkbox-item">
                             <input type="checkbox" name="courses[]" id="phy101" value="PHY101 - Physics I">
-                            <label for="phy101">PHY101 - Physics I</label>
+                            <label for="phy101">AOS101 - African Studies</label>
                         </div>
                         
                         <div class="checkbox-item">
                             <input type="checkbox" name="courses[]" id="phy201" value="PHY201 - Physics II">
-                            <label for="phy201">PHY201 - Physics II</label>
+                            <label for="phy201">HCI201 - Human Computer Interaction</label>
                         </div>
                         
                         <div class="checkbox-item">
                             <input type="checkbox" name="courses[]" id="eng101" value="ENG101 - Technical Writing">
-                            <label for="eng101">ENG101 - Technical Writing</label>
+                            <label for="eng101">CRT101 - Critical Thinking</label>
                         </div>
                     </div>
                 </div>
